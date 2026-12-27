@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Content-Language" content="en" />
+    <title>Gallery | Luma Studio</title>
+
+    <link rel="stylesheet" href="gallery.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+      <span>STORIES THAT DESERVE TO LAST</span>
+      <span>PHOTOGRAPHY · FILMS · CREATIVE STUDIO</span>
+    </div>
+
+    <!-- Main Navigation -->
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="monogram">L</span>
+
+        <span class="brand-name">
+          LUMA
+          <small>STUDIO</small>
+        </span>
+      </a>
+
+      <span class="page-label">GALLERY / 02</span>
+
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav">
+        <a href="index.html">Home</a>
+
+        <a href="gallery.html" class="active">Gallery</a>
+
+        <a href="packages.html">Packages</a>
+
+        <a href="booking.html">Booking</a>
+
+        <a href="contact and about us .html">About Us and Contact</a>
+
+        <a href="about.html#contact" class="nav-cta">Let's Talk</a>
+      </nav>
+    </header>
+
+    <main class="gallery-page">
+      <!-- HERO SECTION -->
+      <section class="hero">
+        <img
+          class="hero-arch left"
+          src="images/wedding-1.jpg"
+          alt="Wedding photography"
+        />
+
+        <img
+          class="hero-arch right"
+          src="images/kids-2.jpg"
+          alt="Children photography"
+        />
+
+        <span class="eyebrow">LUMA STUDIO / PORTFOLIO</span>
+
+        <h1>
+          Luma Studio
+          <em>Gallery</em>
+        </h1>
+
+        <p class="tagline">Every picture tells a story.</p>
+
+        <a class="primary" href="#collections"> Explore our collections </a>
+      </section>
+
+      <!-- INTRODUCTION -->
+      <section class="intro" id="collections">
+        <span class="eyebrow">THE ART OF PHOTOGRAPHY</span>
+
+        <h2>Our Collections</h2>
+
+        <p>
+          Explore wedding, baby and kids, and commercial photography. Every
+          frame captures a feeling worth remembering.
+        </p>
+      </section>
+
+      <!-- GALLERY FILTERS -->
+      <div class="filters" role="group" aria-label="Filter photographs">
+        <button
+          type="button"
+          class="filter active"
+          data-filter="all"
+          aria-pressed="true"
+        >
+          All
+        </button>
+
+        <button
+          type="button"
+          class="filter"
+          data-filter="wedding"
+          aria-pressed="false"
+        >
+          Wedding
+        </button>
+
+        <button
+          type="button"
+          class="filter"
+          data-filter="kids"
+          aria-pressed="false"
+        >
+          Baby & Kids
+        </button>
+
+        <button
+          type="button"
+          class="filter"
+          data-filter="commercial"
+          aria-pressed="false"
+        >
+          Commercial
+        </button>
+      </div>
+
+      <p id="gallery-status" class="sr-only" aria-live="polite">
+        Showing all 9 photographs.
+      </p>
+
+      <!-- PHOTO GALLERY -->
+      <section class="gallery-grid" aria-label="Photography projects">
+        <!-- WEDDING COLLECTION -->
+
+        <article class="photo-card" data-category="wedding">
+          <button class="photo-open" type="button">
+            <img
+              src="images/wedding-1.jpg"
+              alt="Bride and groom embracing at sunset"
+              width="296"
+              height="295"
+            />
+          </button>
+
+          <div class="photo-info">
+            <h2>Forever Begins Here</h2>
+
+            <p>Wedding Collection</p>
+          </div>
+        </article>
+
+        <article class="photo-card" data-category="wedding">
+          <button class="photo-open" type="button">
+            <img
+              src="images/wedding-2.jpg"
+              alt="Bride wearing a long veil beside a window"
+              width="295"
+              height="295"
+            />
+          </button>
+
+          <div class="photo-info">
+            <h2>The Beauty of a Bride</h2>
+
+            <p>Wedding Collection</p>
+          </div>
+        </article>
+
+        <article class="photo-card" data-category="wedding">
+          <button class="photo-open" type="button">
+            <img
+              src="images/wedding-3.jpg"
+              alt="Newly married couple dancing under warm lights"
+              width="296"
+              height="295"
+            />
+          </button>
+
+          <div class="photo-info">
+            <h2>A Dance to Remember</h2>
+
+            <p>Wedding Collection</p>
+          </div>
+        </article>
+
+        <!-- BABY & KIDS COLLECTION -->
+
+        <article class="photo-card" data-category="kids">
+          <button class="photo-open" type="button">
+            <img
+              src="images/kids-1.jpg"
+              alt="Sleeping newborn wrapped in a cream blanket"
+              width="296"
+              height="296"
+            />
+          </button>
+
+          <div class="photo-info">
+            <h2>Little Dreams</h2>
+
+            <p>Newborn Collection</p>
+          </div>
+        </article>
+
+        <article class="photo-card" data-category="kids">
+          <button class="photo-open" type="button">
+            <img
+              src="images/kids-2.jpg"
+              alt="Young child smiling and laughing"
+              width="295"
+              height="296"
+            />
+          </button>
+
+          <div class="photo-info">
+            <h2>Pure Little Joy</h2>
+
+            <p>Children Collection</p>
+          </div>
+        </article>
+
+        <article class="photo-card" data-category="kids">
+          <button class="photo-open" type="button">
+            <img
+              src="images/kids-3.jpg"
+              alt="Children gathered around a birthday cake and balloons"
+              width="296"
+              height="296"
+            />
+          </button>
+
+          <div class="photo-info">
+            <h2>Moments of Wonder</h2>
+
+            <p>Celebration Collection</p>
+          </div>
+        </article>
+
+        <!-- COMMERCIAL COLLECTION -->
+
+        <article class="photo-card" data-category="commercial">
+          <button class="photo-open" type="button">
+            <img
+              src="images/commercial-1.jpg"
+              alt="Gold perfume bottle on a dark surface"
+              width="296"
+              height="296"
+            />
+          </button>
+
+          <div class="photo-info">
+            <h2>Elegance in Every Detail</h2>
+
+            <p>Product Photography</p>
+          </div>
+        </article>
+
+        <article class="photo-card" data-category="commercial">
+          <button class="photo-open" type="button">
+            <img
+              src="images/commercial-2.jpg"
+              alt="Cup of coffee and croissant on a wooden table"
+              width="295"
+              height="296"
+            />
+          </button>
+
+          <div class="photo-info">
+            <h2>Moments of Taste</h2>
+
+            <p>Food Photography</p>
+          </div>
+        </article>
+
+        <article class="photo-card" data-category="commercial">
+          <button class="photo-open" type="button">
+            <img
+              src="images/commercial-3.jpg"
+              alt="Silver wristwatch on a green display surface"
+              width="296"
+              height="296"
+            />
+          </button>
+
+          <div class="photo-info">
+            <h2>Timeless Precision</h2>
+
+            <p>Product Photography</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- NEW SECTION: OUR PHILOSOPHY -->
+      <section class="gallery-philosophy">
+        <div class="philosophy-content">
+          <span class="eyebrow">BEYOND THE FRAME</span>
+
+          <h2>
+            We Capture More
+            <em>Than Moments.</em>
+          </h2>
+
+          <p>
+            A photograph is more than an image. It is a feeling, a memory, and a
+            story that stays with you long after the moment has passed.
+          </p>
+
+          <a href="about.html" class="text-link"> Discover Our Story → </a>
+        </div>
+
+        <div class="philosophy-number">
+          <span>01</span>
+
+          <p>Every moment deserves to be remembered.</p>
+        </div>
+      </section>
+
+      <!-- NEW SECTION: QUOTE -->
+      <section class="gallery-quote">
+        <span class="eyebrow">THE LUMA PERSPECTIVE</span>
+
+        <h2>
+          "The best photographs are the ones that make you feel the moment all
+          over again."
+        </h2>
+
+        <span class="quote-line"></span>
+
+        <p>LUMA STUDIO</p>
+      </section>
+
+      <!-- CLOSING SECTION -->
+      <section class="closing">
+        <span class="eyebrow">LUMA STUDIO</span>
+
+        <h2>Let’s Create Together</h2>
+
+        <p>Photography for the moments, people and stories that matter.</p>
+
+        <a class="primary" href="booking.html"> Plan Your Session </a>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <span class="monogram">L</span>
+
+          <span class="brand-name">
+            LUMA
+            <small>STUDIO</small>
+          </span>
+        </a>
+
+        <p>Stories captured beautifully. Memories preserved forever.</p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Explore</h3>
+
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="packages.html">Packages</a>
+        <a href="booking.html">Booking</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Discover</h3>
+
+        <a href="contact and about us .html">About Us</a>
+        <a href="about.html#contact">Contact</a>
+
+        <a
+          href="https://shabnamwahidi021.wixsite.com/luma-studio"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Visit Our Website ↗
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Luma Studio · Photography & Videography</p>
+
+        <a href="#">Back to Top ↑</a>
+      </div>
+    </footer>
+
+    <!-- LIGHTBOX -->
+    <dialog id="lightbox" aria-label="Photograph viewer">
+      <div class="lightbox-top">
+        <span id="photo-count"></span>
+
+        <button id="slideshow" type="button">▶ Slideshow</button>
+
+        <button id="close-photo" type="button">Close ×</button>
+      </div>
+
+      <img id="large-photo" alt="" />
+
+      <div class="lightbox-bottom">
+        <button id="previous-photo" type="button">←</button>
+
+        <span id="photo-title"></span>
+
+        <button id="next-photo" type="button">→</button>
+      </div>
+
+      <div class="thumbs" id="photo-thumbnails"></div>
+    </dialog>
+
+    <script src="gallery.js"></script>
+  </body>
+</html>
