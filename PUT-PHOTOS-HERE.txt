@@ -1,0 +1,14 @@
+LUMA STUDIO GALLERY
+
+index.html = page, css/style.css = design, js/script.js = actions, images/ = photos
+
+Copy these 9 photos into the images folder, with exactly these names:
+commercial-1.jpg
+commercial-2.jpg
+commercial-3.jpg
+kids-1.jpg
+kids-2.jpg
+kids-3.jpg
+wedding-1.jpg
+wedding-2.jpg
+wedding-3.jpg
